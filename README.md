@@ -36,8 +36,8 @@ A full-stack web application for a tour and travel agency selling East African s
 Requirements: **Node.js 18+** and **MongoDB** (local install or a free MongoDB Atlas cluster).
 
 ```bash
-git clone https://github.com/Kalil20000task/Eri-Tour-and-Travel-Agency1.3.git
-cd Eri-Tour-and-Travel-Agency1.3
+git clone https://github.com/Kalil20000task/Tour-and-Travel-Agency.git
+cd Tour-and-Travel-Agency
 
 # 1. API
 cd backend

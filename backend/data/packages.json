@@ -1,0 +1,737 @@
+[
+  {
+    "title": "Uganda Gorilla Trekking Safari",
+    "slug": "uganda-gorilla-trekking-safari",
+    "destination": "Bwindi Impenetrable Forest, Uganda",
+    "duration": "5 Days / 4 Nights",
+    "durationDays": 5,
+    "price": 2499,
+    "originalPrice": 2899,
+    "rating": 4.9,
+    "reviews": 156,
+    "category": "Primate",
+    "image": "https://images.unsplash.com/photo-1658012756033-f7e3313341c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx1Z2FuZGElMjB3aWxkbGlmZSUyMGdvcmlsbGElMjBzYWZhcml8ZW58MXx8fHwxNzU1ODQ0Nzg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "images": [
+      "https://images.unsplash.com/photo-1658012756033-f7e3313341c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx1Z2FuZGElMjB3aWxkbGlmZSUyMGdvcmlsbGElMjBzYWZhcml8ZW58MXx8fHwxNzU1ODQ0Nzg0fDA&ixlib=rb-4.1.0&q=80&w=1080"
+    ],
+    "description": "Experience face-to-face encounters with mountain gorillas in their natural habitat in Uganda's ancient rainforest.",
+    "features": [
+      "Gorilla Permits",
+      "Lodge Accommodation",
+      "Expert Guide",
+      "All Meals",
+      "Airport Transfer"
+    ],
+    "highlights": [
+      "Mountain Gorillas",
+      "Bwindi Forest",
+      "Local Communities",
+      "Bird Watching"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival and welcome",
+        "description": "Airport pick-up, transfer to your hotel and trip briefing with your guide."
+      },
+      {
+        "day": 2,
+        "title": "Mountain Gorillas",
+        "description": "Full day dedicated to mountain gorillas with your expert guide."
+      },
+      {
+        "day": 3,
+        "title": "Bwindi Forest",
+        "description": "Full day dedicated to bwindi forest with your expert guide."
+      },
+      {
+        "day": 4,
+        "title": "Local Communities",
+        "description": "Full day dedicated to local communities with your expert guide."
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "Breakfast and transfer to the airport for your onward flight."
+      }
+    ],
+    "inclusions": [
+      "Gorilla Permits",
+      "Lodge Accommodation",
+      "Expert Guide",
+      "All Meals",
+      "Airport Transfer",
+      "English-speaking guide",
+      "Bottled water during excursions"
+    ],
+    "exclusions": [
+      "International flights",
+      "Travel insurance",
+      "Visa fees",
+      "Tips and gratuities",
+      "Personal expenses"
+    ],
+    "maxGroup": 8,
+    "status": "active"
+  },
+  {
+    "title": "East African Wildlife Circuit",
+    "slug": "east-african-wildlife-circuit",
+    "destination": "Uganda, Kenya & Tanzania",
+    "duration": "14 Days / 13 Nights",
+    "durationDays": 14,
+    "price": 4299,
+    "originalPrice": 4899,
+    "rating": 4.8,
+    "reviews": 89,
+    "category": "Wildlife",
+    "image": "https://images.unsplash.com/photo-1667209998982-940410cf20e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlYXN0JTIwYWZyaWNhJTIwc2F2YW5uYSUyMHdpbGRsaWZlfGVufDF8fHx8MTc1NTg0NDc5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "images": [
+      "https://images.unsplash.com/photo-1667209998982-940410cf20e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlYXN0JTIwYWZyaWNhJTIwc2F2YW5uYSUyMHdpbGRsaWZlfGVufDF8fHx8MTc1NTg0NDc5MXww&ixlib=rb-4.1.0&q=80&w=1080"
+    ],
+    "description": "Comprehensive East African safari covering Uganda's primates, Kenya's Masai Mara, and Tanzania's Serengeti.",
+    "features": [
+      "Multi-Country",
+      "Big 5 Safari",
+      "Luxury Lodges",
+      "Internal Flights",
+      "All Permits"
+    ],
+    "highlights": [
+      "Serengeti Migration",
+      "Masai Mara",
+      "Gorilla Trekking",
+      "Ngorongoro Crater"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival and welcome",
+        "description": "Airport pick-up, transfer to your hotel and trip briefing with your guide."
+      },
+      {
+        "day": 2,
+        "title": "Serengeti Migration",
+        "description": "Full day dedicated to serengeti migration with your expert guide."
+      },
+      {
+        "day": 3,
+        "title": "Masai Mara",
+        "description": "Full day dedicated to masai mara with your expert guide."
+      },
+      {
+        "day": 4,
+        "title": "Gorilla Trekking",
+        "description": "Full day dedicated to gorilla trekking with your expert guide."
+      },
+      {
+        "day": 5,
+        "title": "Ngorongoro Crater",
+        "description": "Full day dedicated to ngorongoro crater with your expert guide."
+      },
+      {
+        "day": 6,
+        "title": "Serengeti Migration",
+        "description": "Full day dedicated to serengeti migration with your expert guide."
+      },
+      {
+        "day": 7,
+        "title": "Masai Mara",
+        "description": "Full day dedicated to masai mara with your expert guide."
+      },
+      {
+        "day": 8,
+        "title": "Gorilla Trekking",
+        "description": "Full day dedicated to gorilla trekking with your expert guide."
+      },
+      {
+        "day": 9,
+        "title": "Ngorongoro Crater",
+        "description": "Full day dedicated to ngorongoro crater with your expert guide."
+      },
+      {
+        "day": 10,
+        "title": "Serengeti Migration",
+        "description": "Full day dedicated to serengeti migration with your expert guide."
+      },
+      {
+        "day": 11,
+        "title": "Masai Mara",
+        "description": "Full day dedicated to masai mara with your expert guide."
+      },
+      {
+        "day": 12,
+        "title": "Gorilla Trekking",
+        "description": "Full day dedicated to gorilla trekking with your expert guide."
+      },
+      {
+        "day": 13,
+        "title": "Ngorongoro Crater",
+        "description": "Full day dedicated to ngorongoro crater with your expert guide."
+      },
+      {
+        "day": 14,
+        "title": "Departure",
+        "description": "Breakfast and transfer to the airport for your onward flight."
+      }
+    ],
+    "inclusions": [
+      "Multi-Country",
+      "Big 5 Safari",
+      "Luxury Lodges",
+      "Internal Flights",
+      "All Permits",
+      "English-speaking guide",
+      "Bottled water during excursions"
+    ],
+    "exclusions": [
+      "International flights",
+      "Travel insurance",
+      "Visa fees",
+      "Tips and gratuities",
+      "Personal expenses"
+    ],
+    "maxGroup": 12,
+    "status": "active"
+  },
+  {
+    "title": "Rwanda Gorilla & Culture Experience",
+    "slug": "rwanda-gorilla-and-culture-experience",
+    "destination": "Volcanoes National Park, Rwanda",
+    "duration": "7 Days / 6 Nights",
+    "durationDays": 7,
+    "price": 3199,
+    "originalPrice": 3699,
+    "rating": 4.9,
+    "reviews": 124,
+    "category": "Primate",
+    "image": "https://images.unsplash.com/photo-1711198609915-9d492fed9a00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyd2FuZGElMjBnb3JpbGxhJTIwdHJla2tpbmclMjBtb3VudGFpbnN8ZW58MXx8fHwxNzU1ODQ0Nzk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "images": [
+      "https://images.unsplash.com/photo-1711198609915-9d492fed9a00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyd2FuZGElMjBnb3JpbGxhJTIwdHJla2tpbmclMjBtb3VudGFpbnN8ZW58MXx8fHwxNzU1ODQ0Nzk1fDA&ixlib=rb-4.1.0&q=80&w=1080"
+    ],
+    "description": "Combine gorilla trekking with rich Rwandan culture and the inspiring story of recovery and conservation.",
+    "features": [
+      "Gorilla Permits",
+      "Cultural Tours",
+      "Genocide Memorial",
+      "Mountain Views",
+      "Premium Hotels"
+    ],
+    "highlights": [
+      "Mountain Gorillas",
+      "Cultural Immersion",
+      "Kigali City",
+      "Volcanoes Views"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival and welcome",
+        "description": "Airport pick-up, transfer to your hotel and trip briefing with your guide."
+      },
+      {
+        "day": 2,
+        "title": "Mountain Gorillas",
+        "description": "Full day dedicated to mountain gorillas with your expert guide."
+      },
+      {
+        "day": 3,
+        "title": "Cultural Immersion",
+        "description": "Full day dedicated to cultural immersion with your expert guide."
+      },
+      {
+        "day": 4,
+        "title": "Kigali City",
+        "description": "Full day dedicated to kigali city with your expert guide."
+      },
+      {
+        "day": 5,
+        "title": "Volcanoes Views",
+        "description": "Full day dedicated to volcanoes views with your expert guide."
+      },
+      {
+        "day": 6,
+        "title": "Mountain Gorillas",
+        "description": "Full day dedicated to mountain gorillas with your expert guide."
+      },
+      {
+        "day": 7,
+        "title": "Departure",
+        "description": "Breakfast and transfer to the airport for your onward flight."
+      }
+    ],
+    "inclusions": [
+      "Gorilla Permits",
+      "Cultural Tours",
+      "Genocide Memorial",
+      "Mountain Views",
+      "Premium Hotels",
+      "English-speaking guide",
+      "Bottled water during excursions"
+    ],
+    "exclusions": [
+      "International flights",
+      "Travel insurance",
+      "Visa fees",
+      "Tips and gratuities",
+      "Personal expenses"
+    ],
+    "maxGroup": 8,
+    "status": "active"
+  },
+  {
+    "title": "Uganda Murchison Falls Safari",
+    "slug": "uganda-murchison-falls-safari",
+    "destination": "Murchison Falls National Park, Uganda",
+    "duration": "6 Days / 5 Nights",
+    "durationDays": 6,
+    "price": 1899,
+    "originalPrice": 2199,
+    "rating": 4.7,
+    "reviews": 98,
+    "category": "Wildlife",
+    "image": "https://images.unsplash.com/photo-1588539689321-4b4f1391058f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx1Z2FuZGElMjBtdXJjaGlzb24lMjBmYWxscyUyMHNhZmFyaXxlbnwxfHx8fDE3NTU4NDQ4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "images": [
+      "https://images.unsplash.com/photo-1588539689321-4b4f1391058f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx1Z2FuZGElMjBtdXJjaGlzb24lMjBmYWxscyUyMHNhZmFyaXxlbnwxfHx8fDE3NTU4NDQ4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080"
+    ],
+    "description": "Witness the world's most powerful waterfall and abundant wildlife in Uganda's largest national park.",
+    "features": [
+      "Game Drives",
+      "Boat Safari",
+      "Waterfall Views",
+      "Big 4 Wildlife",
+      "Luxury Lodge"
+    ],
+    "highlights": [
+      "Murchison Falls",
+      "Nile River Safari",
+      "Lions & Elephants",
+      "Shoebill Stork"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival and welcome",
+        "description": "Airport pick-up, transfer to your hotel and trip briefing with your guide."
+      },
+      {
+        "day": 2,
+        "title": "Murchison Falls",
+        "description": "Full day dedicated to murchison falls with your expert guide."
+      },
+      {
+        "day": 3,
+        "title": "Nile River Safari",
+        "description": "Full day dedicated to nile river safari with your expert guide."
+      },
+      {
+        "day": 4,
+        "title": "Lions & Elephants",
+        "description": "Full day dedicated to lions & elephants with your expert guide."
+      },
+      {
+        "day": 5,
+        "title": "Shoebill Stork",
+        "description": "Full day dedicated to shoebill stork with your expert guide."
+      },
+      {
+        "day": 6,
+        "title": "Departure",
+        "description": "Breakfast and transfer to the airport for your onward flight."
+      }
+    ],
+    "inclusions": [
+      "Game Drives",
+      "Boat Safari",
+      "Waterfall Views",
+      "Big 4 Wildlife",
+      "Luxury Lodge",
+      "English-speaking guide",
+      "Bottled water during excursions"
+    ],
+    "exclusions": [
+      "International flights",
+      "Travel insurance",
+      "Visa fees",
+      "Tips and gratuities",
+      "Personal expenses"
+    ],
+    "maxGroup": 12,
+    "status": "active"
+  },
+  {
+    "title": "Kenya Masai Mara Migration Safari",
+    "slug": "kenya-masai-mara-migration-safari",
+    "destination": "Masai Mara, Kenya",
+    "duration": "8 Days / 7 Nights",
+    "durationDays": 8,
+    "price": 2899,
+    "originalPrice": 3299,
+    "rating": 4.8,
+    "reviews": 145,
+    "category": "Wildlife",
+    "image": "https://images.unsplash.com/photo-1669557676159-943db13d20a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxrZW55YSUyMG1hc2FpJTIwbWFyYSUyMHNhZmFyaXxlbnwxfHx8fDE3NTU4NDQ4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "images": [
+      "https://images.unsplash.com/photo-1669557676159-943db13d20a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxrZW55YSUyMG1hc2FpJTIwbWFyYSUyMHNhZmFyaXxlbnwxfHx8fDE3NTU4NDQ4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080"
+    ],
+    "description": "Experience the Great Migration and witness millions of wildebeest and zebras crossing the Mara River.",
+    "features": [
+      "Migration Viewing",
+      "Big 5 Safari",
+      "Masai Culture",
+      "Hot Air Balloon",
+      "Luxury Camps"
+    ],
+    "highlights": [
+      "Great Migration",
+      "River Crossings",
+      "Big 5 Animals",
+      "Masai Villages"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival and welcome",
+        "description": "Airport pick-up, transfer to your hotel and trip briefing with your guide."
+      },
+      {
+        "day": 2,
+        "title": "Great Migration",
+        "description": "Full day dedicated to great migration with your expert guide."
+      },
+      {
+        "day": 3,
+        "title": "River Crossings",
+        "description": "Full day dedicated to river crossings with your expert guide."
+      },
+      {
+        "day": 4,
+        "title": "Big 5 Animals",
+        "description": "Full day dedicated to big 5 animals with your expert guide."
+      },
+      {
+        "day": 5,
+        "title": "Masai Villages",
+        "description": "Full day dedicated to masai villages with your expert guide."
+      },
+      {
+        "day": 6,
+        "title": "Great Migration",
+        "description": "Full day dedicated to great migration with your expert guide."
+      },
+      {
+        "day": 7,
+        "title": "River Crossings",
+        "description": "Full day dedicated to river crossings with your expert guide."
+      },
+      {
+        "day": 8,
+        "title": "Departure",
+        "description": "Breakfast and transfer to the airport for your onward flight."
+      }
+    ],
+    "inclusions": [
+      "Migration Viewing",
+      "Big 5 Safari",
+      "Masai Culture",
+      "Hot Air Balloon",
+      "Luxury Camps",
+      "English-speaking guide",
+      "Bottled water during excursions"
+    ],
+    "exclusions": [
+      "International flights",
+      "Travel insurance",
+      "Visa fees",
+      "Tips and gratuities",
+      "Personal expenses"
+    ],
+    "maxGroup": 12,
+    "status": "active"
+  },
+  {
+    "title": "Uganda Chimpanzee & Primate Safari",
+    "slug": "uganda-chimpanzee-and-primate-safari",
+    "destination": "Kibale Forest & Queen Elizabeth, Uganda",
+    "duration": "8 Days / 7 Nights",
+    "durationDays": 8,
+    "price": 2299,
+    "originalPrice": 2699,
+    "rating": 4.6,
+    "reviews": 78,
+    "category": "Primate",
+    "image": "https://images.unsplash.com/photo-1637772833269-e196693f73a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxraWJhbGUlMjBjaGltcGFuemVlJTIwdHJhY2tpbmd8ZW58MXx8ZnwxNzU1ODQ0ODU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "images": [
+      "https://images.unsplash.com/photo-1637772833269-e196693f73a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxraWJhbGUlMjBjaGltcGFuemVlJTIwdHJhY2tpbmd8ZW58MXx8ZnwxNzU1ODQ0ODU5fDA&ixlib=rb-4.1.0&q=80&w=1080"
+    ],
+    "description": "Track chimpanzees in Kibale Forest and enjoy wildlife safari in Queen Elizabeth National Park.",
+    "features": [
+      "Chimpanzee Tracking",
+      "Game Drives",
+      "Boat Safari",
+      "Tree Climbing Lions",
+      "Primate Walk"
+    ],
+    "highlights": [
+      "Chimpanzee Tracking",
+      "Tree-Climbing Lions",
+      "Kazinga Channel",
+      "13 Primate Species"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival and welcome",
+        "description": "Airport pick-up, transfer to your hotel and trip briefing with your guide."
+      },
+      {
+        "day": 2,
+        "title": "Chimpanzee Tracking",
+        "description": "Full day dedicated to chimpanzee tracking with your expert guide."
+      },
+      {
+        "day": 3,
+        "title": "Tree-Climbing Lions",
+        "description": "Full day dedicated to tree-climbing lions with your expert guide."
+      },
+      {
+        "day": 4,
+        "title": "Kazinga Channel",
+        "description": "Full day dedicated to kazinga channel with your expert guide."
+      },
+      {
+        "day": 5,
+        "title": "13 Primate Species",
+        "description": "Full day dedicated to 13 primate species with your expert guide."
+      },
+      {
+        "day": 6,
+        "title": "Chimpanzee Tracking",
+        "description": "Full day dedicated to chimpanzee tracking with your expert guide."
+      },
+      {
+        "day": 7,
+        "title": "Tree-Climbing Lions",
+        "description": "Full day dedicated to tree-climbing lions with your expert guide."
+      },
+      {
+        "day": 8,
+        "title": "Departure",
+        "description": "Breakfast and transfer to the airport for your onward flight."
+      }
+    ],
+    "inclusions": [
+      "Chimpanzee Tracking",
+      "Game Drives",
+      "Boat Safari",
+      "Tree Climbing Lions",
+      "Primate Walk",
+      "English-speaking guide",
+      "Bottled water during excursions"
+    ],
+    "exclusions": [
+      "International flights",
+      "Travel insurance",
+      "Visa fees",
+      "Tips and gratuities",
+      "Personal expenses"
+    ],
+    "maxGroup": 8,
+    "status": "active"
+  },
+  {
+    "title": "Tanzania Serengeti & Ngorongoro Safari",
+    "slug": "tanzania-serengeti-and-ngorongoro-safari",
+    "destination": "Northern Tanzania",
+    "duration": "9 Days / 8 Nights",
+    "durationDays": 9,
+    "price": 3599,
+    "originalPrice": 4099,
+    "rating": 4.9,
+    "reviews": 167,
+    "category": "Wildlife",
+    "image": "https://images.unsplash.com/photo-1560440976-a8a309ea5837?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0YW56YW5pYSUyMHNlcmVuZ2V0aSUyMHdpbGRlYmVlc3QlMjBtaWdyYXRpb258ZW58MXx8fHwxNzU1ODQ0ODUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "images": [
+      "https://images.unsplash.com/photo-1560440976-a8a309ea5837?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0YW56YW5pYSUyMHNlcmVuZ2V0aSUyMHdpbGRlYmVlc3QlMjBtaWdyYXRpb258ZW58MXx8fHwxNzU1ODQ0ODUwfDA&ixlib=rb-4.1.0&q=80&w=1080"
+    ],
+    "description": "Explore Tanzania's iconic Serengeti plains and the incredible Ngorongoro Crater ecosystem.",
+    "features": [
+      "Serengeti Safari",
+      "Ngorongoro Crater",
+      "Big 5 Viewing",
+      "Migration Tracking",
+      "Luxury Lodges"
+    ],
+    "highlights": [
+      "Endless Plains",
+      "Ngorongoro Crater",
+      "Big 5 Animals",
+      "Olduvai Gorge"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival and welcome",
+        "description": "Airport pick-up, transfer to your hotel and trip briefing with your guide."
+      },
+      {
+        "day": 2,
+        "title": "Endless Plains",
+        "description": "Full day dedicated to endless plains with your expert guide."
+      },
+      {
+        "day": 3,
+        "title": "Ngorongoro Crater",
+        "description": "Full day dedicated to ngorongoro crater with your expert guide."
+      },
+      {
+        "day": 4,
+        "title": "Big 5 Animals",
+        "description": "Full day dedicated to big 5 animals with your expert guide."
+      },
+      {
+        "day": 5,
+        "title": "Olduvai Gorge",
+        "description": "Full day dedicated to olduvai gorge with your expert guide."
+      },
+      {
+        "day": 6,
+        "title": "Endless Plains",
+        "description": "Full day dedicated to endless plains with your expert guide."
+      },
+      {
+        "day": 7,
+        "title": "Ngorongoro Crater",
+        "description": "Full day dedicated to ngorongoro crater with your expert guide."
+      },
+      {
+        "day": 8,
+        "title": "Big 5 Animals",
+        "description": "Full day dedicated to big 5 animals with your expert guide."
+      },
+      {
+        "day": 9,
+        "title": "Departure",
+        "description": "Breakfast and transfer to the airport for your onward flight."
+      }
+    ],
+    "inclusions": [
+      "Serengeti Safari",
+      "Ngorongoro Crater",
+      "Big 5 Viewing",
+      "Migration Tracking",
+      "Luxury Lodges",
+      "English-speaking guide",
+      "Bottled water during excursions"
+    ],
+    "exclusions": [
+      "International flights",
+      "Travel insurance",
+      "Visa fees",
+      "Tips and gratuities",
+      "Personal expenses"
+    ],
+    "maxGroup": 12,
+    "status": "active"
+  },
+  {
+    "title": "Uganda Cultural & Scenic Tour",
+    "slug": "uganda-cultural-and-scenic-tour",
+    "destination": "Multiple Regions, Uganda",
+    "duration": "10 Days / 9 Nights",
+    "durationDays": 10,
+    "price": 1699,
+    "originalPrice": 1999,
+    "rating": 4.5,
+    "reviews": 56,
+    "category": "Cultural",
+    "image": "https://images.unsplash.com/photo-1559038241-a7851fa59467?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx1Z2FuZGElMjBsYWtlJTIwYnVueW9ueWklMjBzY2VuaWN8ZW58MXx8fHwxNzU1ODQ0ODYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "images": [
+      "https://images.unsplash.com/photo-1559038241-a7851fa59467?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx1Z2FuZGElMjBsYWtlJTIwYnVueW9ueWklMjBzY2VuaWN8ZW58MXx8fHwxNzU1ODQ0ODYzfDA&ixlib=rb-4.1.0&q=80&w=1080"
+    ],
+    "description": "Discover Uganda's rich culture, scenic lakes, and warm hospitality while supporting local communities.",
+    "features": [
+      "Cultural Immersion",
+      "Lake Bunyonyi",
+      "Local Communities",
+      "Traditional Crafts",
+      "Scenic Drives"
+    ],
+    "highlights": [
+      "Lake Bunyonyi",
+      "Cultural Villages",
+      "Craft Markets",
+      "Scenic Landscapes"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival and welcome",
+        "description": "Airport pick-up, transfer to your hotel and trip briefing with your guide."
+      },
+      {
+        "day": 2,
+        "title": "Lake Bunyonyi",
+        "description": "Full day dedicated to lake bunyonyi with your expert guide."
+      },
+      {
+        "day": 3,
+        "title": "Cultural Villages",
+        "description": "Full day dedicated to cultural villages with your expert guide."
+      },
+      {
+        "day": 4,
+        "title": "Craft Markets",
+        "description": "Full day dedicated to craft markets with your expert guide."
+      },
+      {
+        "day": 5,
+        "title": "Scenic Landscapes",
+        "description": "Full day dedicated to scenic landscapes with your expert guide."
+      },
+      {
+        "day": 6,
+        "title": "Lake Bunyonyi",
+        "description": "Full day dedicated to lake bunyonyi with your expert guide."
+      },
+      {
+        "day": 7,
+        "title": "Cultural Villages",
+        "description": "Full day dedicated to cultural villages with your expert guide."
+      },
+      {
+        "day": 8,
+        "title": "Craft Markets",
+        "description": "Full day dedicated to craft markets with your expert guide."
+      },
+      {
+        "day": 9,
+        "title": "Scenic Landscapes",
+        "description": "Full day dedicated to scenic landscapes with your expert guide."
+      },
+      {
+        "day": 10,
+        "title": "Departure",
+        "description": "Breakfast and transfer to the airport for your onward flight."
+      }
+    ],
+    "inclusions": [
+      "Cultural Immersion",
+      "Lake Bunyonyi",
+      "Local Communities",
+      "Traditional Crafts",
+      "Scenic Drives",
+      "English-speaking guide",
+      "Bottled water during excursions"
+    ],
+    "exclusions": [
+      "International flights",
+      "Travel insurance",
+      "Visa fees",
+      "Tips and gratuities",
+      "Personal expenses"
+    ],
+    "maxGroup": 14,
+    "status": "active"
+  }
+]
